@@ -1,0 +1,14 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="mexo-code-ai"
+version="0.1.0"
+description="Terminal AI coding assistant built from scratch. Made by Mexo."
+readme="README.md"
+requires-python=">=3.9"
+license={text="MIT"}
+
+[project.scripts]
+mexo-code-ai="mexo_code_ai.__main__:main"
