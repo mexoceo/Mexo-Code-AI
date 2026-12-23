@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use Mexo Code AI, please cite it."
+title: "Mexo Code AI"
+authors:
+  - name: "Mexo"
+    alias: mexoceo
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/mexoceo/Mexo-Code-AI"

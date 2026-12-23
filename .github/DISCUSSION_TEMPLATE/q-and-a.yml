@@ -1,0 +1,8 @@
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Ask about using Mexo Code AI
+    validations:
+      required: true
